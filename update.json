@@ -1,7 +1,7 @@
 {
-  "version": "1.0.2612142226",
-  "url": "bundle-1.0.2612142226.zip",
-  "checksum": "062c875fa688656ccbcb13eb377336a149a93897cb59c0e9c0a61b6e520890b2",
+  "version": "1.0.2612142230",
+  "url": "bundle-1.0.2612142230.zip",
+  "checksum": "6919f977fb127bd877ef29976b8af5ca10025f2659df98c7e1a78c047f906539",
   "manifest": [
     {
       "file_name": "assets/ibm-plex-sans-arabic-arabic-400-normal-CyU-ddYS.woff2",
@@ -64,10 +64,10 @@
       "size": 17780
     },
     {
-      "file_name": "assets/index-B2sV_PL2.js",
-      "file_hash": "f47f05fb163283a451c34a5b24d89a5b7f6050a5ea7dd4c05bc185f803b22d1a",
-      "path": "files/f47f05fb163283a451c34a5b24d89a5b7f6050a5ea7dd4c05bc185f803b22d1a/f",
-      "size": 44178
+      "file_name": "assets/index-C1X-xFbS.js",
+      "file_hash": "c75b94f447d16ac15eda3c6b139be2041009dee23a2cb735ac66da0324ad2b62",
+      "path": "files/c75b94f447d16ac15eda3c6b139be2041009dee23a2cb735ac66da0324ad2b62/f",
+      "size": 44341
     },
     {
       "file_name": "assets/index-DMP1_xBd.css",
@@ -76,42 +76,42 @@
       "size": 13939
     },
     {
-      "file_name": "assets/web-AG22PbgF.js",
-      "file_hash": "f694f1ff85f2cfe775f458c73ca71b7f3c8ef0e2e21ab112625fbf8d7389849f",
-      "path": "files/f694f1ff85f2cfe775f458c73ca71b7f3c8ef0e2e21ab112625fbf8d7389849f/f",
-      "size": 5090
-    },
-    {
-      "file_name": "assets/web-BSBAJmv6.js",
-      "file_hash": "ffcbd45d89090bf217580e4fd826cfbaf01bbc7c86da06b8e1bc177b6f3d4b75",
-      "path": "files/ffcbd45d89090bf217580e4fd826cfbaf01bbc7c86da06b8e1bc177b6f3d4b75/f",
-      "size": 1992
-    },
-    {
-      "file_name": "assets/web-CNA5njQo.js",
-      "file_hash": "07cbe70b3c8381d0d5571110ae568dadc7aeb496564921e39422d83a08eab2e3",
-      "path": "files/07cbe70b3c8381d0d5571110ae568dadc7aeb496564921e39422d83a08eab2e3/f",
-      "size": 844
-    },
-    {
-      "file_name": "assets/web-CWd3o_p0.js",
-      "file_hash": "42fd006f1096809303cfb247d643957150ab2b2914ea0c45bc4ceefd96090e2f",
-      "path": "files/42fd006f1096809303cfb247d643957150ab2b2914ea0c45bc4ceefd96090e2f/f",
-      "size": 2552
-    },
-    {
-      "file_name": "assets/web-CZ4JbnVG.js",
-      "file_hash": "fce29fe21181dc994d79f0bb12c6a67123fc26211af88a8e15d6a4a8ff8090c3",
-      "path": "files/fce29fe21181dc994d79f0bb12c6a67123fc26211af88a8e15d6a4a8ff8090c3/f",
+      "file_name": "assets/web-BAgAnf5V.js",
+      "file_hash": "34294e73973cbe0083906193a683e58f64a326b6347d70519e0659a1a12b64ef",
+      "path": "files/34294e73973cbe0083906193a683e58f64a326b6347d70519e0659a1a12b64ef/f",
       "size": 894
     },
     {
+      "file_name": "assets/web-Bn-fG1j5.js",
+      "file_hash": "045454a4ad7b50ccd81072a6fc1ce866f89752f4f9304a3c6a3b73eac32e0518",
+      "path": "files/045454a4ad7b50ccd81072a6fc1ce866f89752f4f9304a3c6a3b73eac32e0518/f",
+      "size": 2552
+    },
+    {
+      "file_name": "assets/web-C5KQ_5DQ.js",
+      "file_hash": "a1adc8ef100bc84ac2d556aad1728a7dfcda36f2f3c83607967f134f1619d758",
+      "path": "files/a1adc8ef100bc84ac2d556aad1728a7dfcda36f2f3c83607967f134f1619d758/f",
+      "size": 5090
+    },
+    {
+      "file_name": "assets/web-CfUncy7I.js",
+      "file_hash": "4df7caf282ca6e2d89af1851c0b6fb6b26de61187451e910317dfe3defcd80ef",
+      "path": "files/4df7caf282ca6e2d89af1851c0b6fb6b26de61187451e910317dfe3defcd80ef/f",
+      "size": 1992
+    },
+    {
+      "file_name": "assets/web-D4z2_0CJ.js",
+      "file_hash": "f81283405c8c213997eeaebe4a3c1b4d27816de71ef9b2082204730c73fe2c29",
+      "path": "files/f81283405c8c213997eeaebe4a3c1b4d27816de71ef9b2082204730c73fe2c29/f",
+      "size": 844
+    },
+    {
       "file_name": "index.html",
-      "file_hash": "265814b79a7823114ef1b89fdec3774c617063dd45f64e9ed9e019873f7eeb7c",
-      "path": "files/265814b79a7823114ef1b89fdec3774c617063dd45f64e9ed9e019873f7eeb7c/f",
+      "file_hash": "2db619ef46a6b9223581c367a8551d3f3092d700168253382376d6a909511f6d",
+      "path": "files/2db619ef46a6b9223581c367a8551d3f3092d700168253382376d6a909511f6d/f",
       "size": 2329
     }
   ],
   "minNative": "1.0.0",
-  "date": "2026-12-14T20:26:27.566Z"
+  "date": "2026-12-14T20:30:43.108Z"
 }
