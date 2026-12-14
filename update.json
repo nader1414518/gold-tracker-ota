@@ -1,7 +1,7 @@
 {
-  "version": "1.0.2612142230",
-  "url": "bundle-1.0.2612142230.zip",
-  "checksum": "6919f977fb127bd877ef29976b8af5ca10025f2659df98c7e1a78c047f906539",
+  "version": "1.0.2612142253",
+  "url": "bundle-1.0.2612142253.zip",
+  "checksum": "1f9a4450efa20fb3674c3ac41d9a5e08452a5b5da9ac622430fa9040e1a9c8dc",
   "manifest": [
     {
       "file_name": "assets/ibm-plex-sans-arabic-arabic-400-normal-CyU-ddYS.woff2",
@@ -64,10 +64,10 @@
       "size": 17780
     },
     {
-      "file_name": "assets/index-C1X-xFbS.js",
-      "file_hash": "c75b94f447d16ac15eda3c6b139be2041009dee23a2cb735ac66da0324ad2b62",
-      "path": "files/c75b94f447d16ac15eda3c6b139be2041009dee23a2cb735ac66da0324ad2b62/f",
-      "size": 44341
+      "file_name": "assets/index-CIM2xdwZ.js",
+      "file_hash": "eca84464f312952bf1d398ae24d0c1c659fc3e80153675b3de3c457f4262fb38",
+      "path": "files/eca84464f312952bf1d398ae24d0c1c659fc3e80153675b3de3c457f4262fb38/f",
+      "size": 44863
     },
     {
       "file_name": "assets/index-DMP1_xBd.css",
@@ -76,42 +76,42 @@
       "size": 13939
     },
     {
-      "file_name": "assets/web-BAgAnf5V.js",
-      "file_hash": "34294e73973cbe0083906193a683e58f64a326b6347d70519e0659a1a12b64ef",
-      "path": "files/34294e73973cbe0083906193a683e58f64a326b6347d70519e0659a1a12b64ef/f",
-      "size": 894
-    },
-    {
-      "file_name": "assets/web-Bn-fG1j5.js",
-      "file_hash": "045454a4ad7b50ccd81072a6fc1ce866f89752f4f9304a3c6a3b73eac32e0518",
-      "path": "files/045454a4ad7b50ccd81072a6fc1ce866f89752f4f9304a3c6a3b73eac32e0518/f",
-      "size": 2552
-    },
-    {
-      "file_name": "assets/web-C5KQ_5DQ.js",
-      "file_hash": "a1adc8ef100bc84ac2d556aad1728a7dfcda36f2f3c83607967f134f1619d758",
-      "path": "files/a1adc8ef100bc84ac2d556aad1728a7dfcda36f2f3c83607967f134f1619d758/f",
-      "size": 5090
-    },
-    {
-      "file_name": "assets/web-CfUncy7I.js",
-      "file_hash": "4df7caf282ca6e2d89af1851c0b6fb6b26de61187451e910317dfe3defcd80ef",
-      "path": "files/4df7caf282ca6e2d89af1851c0b6fb6b26de61187451e910317dfe3defcd80ef/f",
+      "file_name": "assets/web-Cd3GUiKX.js",
+      "file_hash": "66bc0f7948b94218b120091601f8b2f26f89f686602ddbd6aeed340c642537d5",
+      "path": "files/66bc0f7948b94218b120091601f8b2f26f89f686602ddbd6aeed340c642537d5/f",
       "size": 1992
     },
     {
-      "file_name": "assets/web-D4z2_0CJ.js",
-      "file_hash": "f81283405c8c213997eeaebe4a3c1b4d27816de71ef9b2082204730c73fe2c29",
-      "path": "files/f81283405c8c213997eeaebe4a3c1b4d27816de71ef9b2082204730c73fe2c29/f",
+      "file_name": "assets/web-CujqVClK.js",
+      "file_hash": "070bd5692a12ca9ff102ca8f8de28f79de875e42f77f57013263735d370f2d3c",
+      "path": "files/070bd5692a12ca9ff102ca8f8de28f79de875e42f77f57013263735d370f2d3c/f",
       "size": 844
     },
     {
+      "file_name": "assets/web-DecaYHEJ.js",
+      "file_hash": "049383cac17e0789995645cfe6499e31dd8a461ef7ba2bc63cac2581426a745f",
+      "path": "files/049383cac17e0789995645cfe6499e31dd8a461ef7ba2bc63cac2581426a745f/f",
+      "size": 2552
+    },
+    {
+      "file_name": "assets/web-DqPOLAht.js",
+      "file_hash": "3ba135b8b26d68b0b0019907baf56223ef710bb769cfd020c3ef0df832fe5095",
+      "path": "files/3ba135b8b26d68b0b0019907baf56223ef710bb769cfd020c3ef0df832fe5095/f",
+      "size": 5090
+    },
+    {
+      "file_name": "assets/web-FOJ6E-UG.js",
+      "file_hash": "5e8a5d1c9174be102f1b51c82149f4e9a3363adc0495b887eff9d5ff8803aada",
+      "path": "files/5e8a5d1c9174be102f1b51c82149f4e9a3363adc0495b887eff9d5ff8803aada/f",
+      "size": 894
+    },
+    {
       "file_name": "index.html",
-      "file_hash": "2db619ef46a6b9223581c367a8551d3f3092d700168253382376d6a909511f6d",
-      "path": "files/2db619ef46a6b9223581c367a8551d3f3092d700168253382376d6a909511f6d/f",
+      "file_hash": "7061bf9a8534591cf7116f21aadd63e20d35e8b27146816153cc6c4649bfb5fb",
+      "path": "files/7061bf9a8534591cf7116f21aadd63e20d35e8b27146816153cc6c4649bfb5fb/f",
       "size": 2329
     }
   ],
   "minNative": "1.0.0",
-  "date": "2026-12-14T20:30:43.108Z"
+  "date": "2026-12-14T20:53:26.226Z"
 }
