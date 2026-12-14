@@ -1,7 +1,7 @@
 {
-  "version": "1.0.2612142253",
-  "url": "bundle-1.0.2612142253.zip",
-  "checksum": "1f9a4450efa20fb3674c3ac41d9a5e08452a5b5da9ac622430fa9040e1a9c8dc",
+  "version": "1.0.2612142254",
+  "url": "bundle-1.0.2612142254.zip",
+  "checksum": "cb4e306cf23b723c3c2dad8fa1f95c7fcd57955b79d22c50062b5535460b22e6",
   "manifest": [
     {
       "file_name": "assets/ibm-plex-sans-arabic-arabic-400-normal-CyU-ddYS.woff2",
@@ -64,10 +64,10 @@
       "size": 17780
     },
     {
-      "file_name": "assets/index-CIM2xdwZ.js",
-      "file_hash": "eca84464f312952bf1d398ae24d0c1c659fc3e80153675b3de3c457f4262fb38",
-      "path": "files/eca84464f312952bf1d398ae24d0c1c659fc3e80153675b3de3c457f4262fb38/f",
-      "size": 44863
+      "file_name": "assets/index-2jbrm23U.js",
+      "file_hash": "7721e3d43206bb7c17943dd31952c19fcfed4e98c71c78b571ac62c7f3569f93",
+      "path": "files/7721e3d43206bb7c17943dd31952c19fcfed4e98c71c78b571ac62c7f3569f93/f",
+      "size": 45770
     },
     {
       "file_name": "assets/index-DMP1_xBd.css",
@@ -76,42 +76,42 @@
       "size": 13939
     },
     {
-      "file_name": "assets/web-Cd3GUiKX.js",
-      "file_hash": "66bc0f7948b94218b120091601f8b2f26f89f686602ddbd6aeed340c642537d5",
-      "path": "files/66bc0f7948b94218b120091601f8b2f26f89f686602ddbd6aeed340c642537d5/f",
-      "size": 1992
-    },
-    {
-      "file_name": "assets/web-CujqVClK.js",
-      "file_hash": "070bd5692a12ca9ff102ca8f8de28f79de875e42f77f57013263735d370f2d3c",
-      "path": "files/070bd5692a12ca9ff102ca8f8de28f79de875e42f77f57013263735d370f2d3c/f",
+      "file_name": "assets/web-B25rR3K6.js",
+      "file_hash": "2ae73086b24ff5734bf6a21bae10dfc069f5e1d497743d288c2d103450218c5f",
+      "path": "files/2ae73086b24ff5734bf6a21bae10dfc069f5e1d497743d288c2d103450218c5f/f",
       "size": 844
     },
     {
-      "file_name": "assets/web-DecaYHEJ.js",
-      "file_hash": "049383cac17e0789995645cfe6499e31dd8a461ef7ba2bc63cac2581426a745f",
-      "path": "files/049383cac17e0789995645cfe6499e31dd8a461ef7ba2bc63cac2581426a745f/f",
+      "file_name": "assets/web-CHIYW6ij.js",
+      "file_hash": "9357b13218131991df659e1d755d58b1a058b9e43091e9a22d941ae2471ccd00",
+      "path": "files/9357b13218131991df659e1d755d58b1a058b9e43091e9a22d941ae2471ccd00/f",
       "size": 2552
     },
     {
-      "file_name": "assets/web-DqPOLAht.js",
-      "file_hash": "3ba135b8b26d68b0b0019907baf56223ef710bb769cfd020c3ef0df832fe5095",
-      "path": "files/3ba135b8b26d68b0b0019907baf56223ef710bb769cfd020c3ef0df832fe5095/f",
-      "size": 5090
+      "file_name": "assets/web-DgZSLXYg.js",
+      "file_hash": "ca30b731c435ff4e0da07e74a4ea2dcfbe5facce3afe015262a4b2df3af605fc",
+      "path": "files/ca30b731c435ff4e0da07e74a4ea2dcfbe5facce3afe015262a4b2df3af605fc/f",
+      "size": 1992
     },
     {
-      "file_name": "assets/web-FOJ6E-UG.js",
-      "file_hash": "5e8a5d1c9174be102f1b51c82149f4e9a3363adc0495b887eff9d5ff8803aada",
-      "path": "files/5e8a5d1c9174be102f1b51c82149f4e9a3363adc0495b887eff9d5ff8803aada/f",
+      "file_name": "assets/web-b96YaSlw.js",
+      "file_hash": "49c4d8662de924ea60a6fe4878cc44997ed7d3fca0ebabdf698d63e7a640bd75",
+      "path": "files/49c4d8662de924ea60a6fe4878cc44997ed7d3fca0ebabdf698d63e7a640bd75/f",
       "size": 894
     },
     {
+      "file_name": "assets/web-iAKjVtMt.js",
+      "file_hash": "87994d141200f9f3f388b3bddb2da982f35eb1c3a5e442579ca257d710b46baa",
+      "path": "files/87994d141200f9f3f388b3bddb2da982f35eb1c3a5e442579ca257d710b46baa/f",
+      "size": 5090
+    },
+    {
       "file_name": "index.html",
-      "file_hash": "7061bf9a8534591cf7116f21aadd63e20d35e8b27146816153cc6c4649bfb5fb",
-      "path": "files/7061bf9a8534591cf7116f21aadd63e20d35e8b27146816153cc6c4649bfb5fb/f",
+      "file_hash": "a3d88a3b42d5c2c012efac923d7d44e9db42d039acc336b92333b93a5dea9db6",
+      "path": "files/a3d88a3b42d5c2c012efac923d7d44e9db42d039acc336b92333b93a5dea9db6/f",
       "size": 2329
     }
   ],
   "minNative": "1.0.0",
-  "date": "2026-12-14T20:53:26.226Z"
+  "date": "2026-12-14T20:54:35.436Z"
 }
