@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#0a0805" />
+  <title>الدهب بكام</title>
+  <script type="module" crossorigin src="./assets/index-CJQLy7O5.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DMP1_xBd.css">
+</head>
+<body data-theme="gold">
+  <div id="bg"></div>
+  <div id="ptr" aria-hidden="true">
+    <svg viewBox="0 0 24 24"><circle class="ptr-track" cx="12" cy="12" r="9"/><circle class="ptr-arc" cx="12" cy="12" r="9" pathLength="100"/></svg>
+  </div>
+
+  <main id="screens">
+    <section class="screen" id="s-gold"></section>
+    <section class="screen" id="s-silver"></section>
+    <section class="screen" id="s-calc"></section>
+    <section class="screen" id="s-zakat"></section>
+    <section class="screen" id="s-more"></section>
+  </main>
+
+  <nav id="tabs" aria-label="التنقل الرئيسي">
+    <i id="ind"></i>
+    <button data-i="0" aria-label="الذهب">
+      <svg viewBox="0 0 24 24"><path d="M4 18l2.2-7h11.6L20 18z"/><path d="M8.5 11l1-4h5l1 4"/><path d="M9 14.5h6"/></svg><span>الذهب</span>
+    </button>
+    <button data-i="1" aria-label="الفضة">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.8"/><path d="M12 9.6v4.8M10.2 12h3.6"/></svg><span>الفضة</span>
+    </button>
+    <button data-i="2" aria-label="الحاسبة">
+      <svg viewBox="0 0 24 24"><rect x="5" y="3.5" width="14" height="17" rx="3"/><path d="M8.5 8h7"/><path d="M8.5 12.5h.01M12 12.5h.01M15.5 12.5h.01M8.5 16.5h.01M12 16.5h.01M15.5 16.5h.01"/></svg><span>الحاسبة</span>
+    </button>
+    <button data-i="3" aria-label="الزكاة">
+      <svg viewBox="0 0 24 24"><path d="M20 14.2A8.5 8.5 0 1 1 9.8 4a6.6 6.6 0 0 0 10.2 10.2z"/><path d="M16.5 5.2l.5 1.3 1.3.5-1.3.5-.5 1.3-.5-1.3-1.3-.5 1.3-.5z"/></svg><span>الزكاة</span>
+    </button>
+    <button data-i="4" aria-label="المزيد">
+      <svg viewBox="0 0 24 24"><path d="M5 7h9M18 7h1M5 17h1M10 17h9"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg><span>المزيد</span>
+    </button>
+  </nav>
+</body>
+</html>

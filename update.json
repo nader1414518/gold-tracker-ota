@@ -1,7 +1,117 @@
 {
-  "version": "1.0.2612142221",
-  "url": "bundle-1.0.2612142221.zip",
-  "checksum": "88893667b8a2be77be5ca3d0afe721dd8dff617263c6a8e1f504dfde038f871d",
+  "version": "1.0.2612142224",
+  "url": "bundle-1.0.2612142224.zip",
+  "checksum": "8d79dc0ecf733a8ef154111a1e98ab62eb565c8177f231e749690136c70559d8",
+  "manifest": [
+    {
+      "file_name": "assets/ibm-plex-sans-arabic-arabic-400-normal-CyU-ddYS.woff2",
+      "file_hash": "6010e7fd0dce5d527583951750728cbe3c895efbd16aa0f809ab8c824878c9d8",
+      "path": "files/6010e7fd0dce5d527583951750728cbe3c895efbd16aa0f809ab8c824878c9d8/f",
+      "size": 42848
+    },
+    {
+      "file_name": "assets/ibm-plex-sans-arabic-arabic-400-normal-EA1o-u_Q.woff",
+      "file_hash": "5777059c6186b4575f2097b83bf5ac50175b24ea8c430586f5be39a607875c21",
+      "path": "files/5777059c6186b4575f2097b83bf5ac50175b24ea8c430586f5be39a607875c21/f",
+      "size": 44136
+    },
+    {
+      "file_name": "assets/ibm-plex-sans-arabic-arabic-500-normal-C4MQITzh.woff2",
+      "file_hash": "90aef64fea9794f232332e907d45810ab268d1a11721340025eba2a2cdb36d5c",
+      "path": "files/90aef64fea9794f232332e907d45810ab268d1a11721340025eba2a2cdb36d5c/f",
+      "size": 45296
+    },
+    {
+      "file_name": "assets/ibm-plex-sans-arabic-arabic-500-normal-DPXcppbm.woff",
+      "file_hash": "9f5b9493535d6c8475381fa8414bb57058c8fe3d8a7dc27db6732e94eb8ac386",
+      "path": "files/9f5b9493535d6c8475381fa8414bb57058c8fe3d8a7dc27db6732e94eb8ac386/f",
+      "size": 46924
+    },
+    {
+      "file_name": "assets/ibm-plex-sans-arabic-arabic-700-normal-9rXc6cUL.woff",
+      "file_hash": "db496b08765417c5e5f418192802d71f0dcace4d337131a8e1127591accd8fa7",
+      "path": "files/db496b08765417c5e5f418192802d71f0dcace4d337131a8e1127591accd8fa7/f",
+      "size": 44364
+    },
+    {
+      "file_name": "assets/ibm-plex-sans-arabic-arabic-700-normal-DrtBj6UE.woff2",
+      "file_hash": "04c730b4292731ccedadd5bd80756124364ae4923895145d9cd7b1f28e443de1",
+      "path": "files/04c730b4292731ccedadd5bd80756124364ae4923895145d9cd7b1f28e443de1/f",
+      "size": 44280
+    },
+    {
+      "file_name": "assets/ibm-plex-sans-arabic-latin-400-normal-Bo5KPYvw.woff2",
+      "file_hash": "9ed8dcb02e6c7246de4c120295fafa39a7bb73085f4951a4524a07dc911069f2",
+      "path": "files/9ed8dcb02e6c7246de4c120295fafa39a7bb73085f4951a4524a07dc911069f2/f",
+      "size": 19164
+    },
+    {
+      "file_name": "assets/ibm-plex-sans-arabic-latin-400-normal-CFZh1unN.woff",
+      "file_hash": "dba043d3901c69646b7c0deacbf7762b905887e43a394c115b02303b08bdca17",
+      "path": "files/dba043d3901c69646b7c0deacbf7762b905887e43a394c115b02303b08bdca17/f",
+      "size": 17512
+    },
+    {
+      "file_name": "assets/ibm-plex-sans-arabic-latin-700-normal-BzSf6GNr.woff2",
+      "file_hash": "ae2d59f91ecf9f7ed279e4a1fc1a9da8170fb0ce5b9152917a8f759033f5777c",
+      "path": "files/ae2d59f91ecf9f7ed279e4a1fc1a9da8170fb0ce5b9152917a8f759033f5777c/f",
+      "size": 19504
+    },
+    {
+      "file_name": "assets/ibm-plex-sans-arabic-latin-700-normal-Cl4F7CZR.woff",
+      "file_hash": "14d664226fe6aba968ad8b6edd8fe2a97e4a783fb06bf97bc394e2859634695d",
+      "path": "files/14d664226fe6aba968ad8b6edd8fe2a97e4a783fb06bf97bc394e2859634695d/f",
+      "size": 17780
+    },
+    {
+      "file_name": "assets/index-CJQLy7O5.js",
+      "file_hash": "6d457a353770abb9ca2143cb630ad96699b576c030f461079b28b358019523db",
+      "path": "files/6d457a353770abb9ca2143cb630ad96699b576c030f461079b28b358019523db/f",
+      "size": 44178
+    },
+    {
+      "file_name": "assets/index-DMP1_xBd.css",
+      "file_hash": "12ce8ab8ef0b953e79d18eb16c78e2d8d07151d4d61df99c2564b5c303c54c34",
+      "path": "files/12ce8ab8ef0b953e79d18eb16c78e2d8d07151d4d61df99c2564b5c303c54c34/f",
+      "size": 13939
+    },
+    {
+      "file_name": "assets/web-BVKTDPM2.js",
+      "file_hash": "3970f3409c48c792b6bc8d20050a3d829d75759388d07bb986d3d0310190c3d9",
+      "path": "files/3970f3409c48c792b6bc8d20050a3d829d75759388d07bb986d3d0310190c3d9/f",
+      "size": 2552
+    },
+    {
+      "file_name": "assets/web-Be7AfyOo.js",
+      "file_hash": "35cdb1829215909fb65bb544454a09aba2dc5b84308e4b39a252f8edbf37cde4",
+      "path": "files/35cdb1829215909fb65bb544454a09aba2dc5b84308e4b39a252f8edbf37cde4/f",
+      "size": 894
+    },
+    {
+      "file_name": "assets/web-CgT4GVc0.js",
+      "file_hash": "8244126ada883c65a87a5822eb4d9d40cd374de0a696b9b929021b5f6ad3129f",
+      "path": "files/8244126ada883c65a87a5822eb4d9d40cd374de0a696b9b929021b5f6ad3129f/f",
+      "size": 5090
+    },
+    {
+      "file_name": "assets/web-DQpKm3j8.js",
+      "file_hash": "d91c521534f6d9437349d978658911894675381945ffd189d03b38f106614c49",
+      "path": "files/d91c521534f6d9437349d978658911894675381945ffd189d03b38f106614c49/f",
+      "size": 844
+    },
+    {
+      "file_name": "assets/web-PmYP7ZoQ.js",
+      "file_hash": "87eae702772e58e416271aa371095073b648bb1088d3a5ddaefb99b36ee0b3a3",
+      "path": "files/87eae702772e58e416271aa371095073b648bb1088d3a5ddaefb99b36ee0b3a3/f",
+      "size": 1992
+    },
+    {
+      "file_name": "index.html",
+      "file_hash": "9a22394c4b898d439ef9daa5a2033d786c066a61cd0c84d1d8c2be7e1dc82eaa",
+      "path": "files/9a22394c4b898d439ef9daa5a2033d786c066a61cd0c84d1d8c2be7e1dc82eaa/f",
+      "size": 2329
+    }
+  ],
   "minNative": "1.0.0",
-  "date": "2026-12-14T20:21:11.110Z"
+  "date": "2026-12-14T20:24:19.654Z"
 }
